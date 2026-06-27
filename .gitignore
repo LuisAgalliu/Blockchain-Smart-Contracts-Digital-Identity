@@ -1,0 +1,57 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.local
+*.env
+
+# Encryption keys and private data
+secret.key
+*.key
+*.pem
+private-key.json
+secrets.json
+mnemonic.txt
+
+# Local databases and generated identity files
+identity_data.db
+*.db
+*.sqlite
+*.sqlite3
+identities.json
+
+# Flask / Python logs
+*.log
+instance/
+.webassets-cache
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Visual Studio / VS Code / IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.rsuser
+
+# OS files
+.DS_Store
+Thumbs.db
